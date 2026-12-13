@@ -41,13 +41,20 @@
   a:hover { color:#c084fc; text-shadow:0 0 10px rgba(192,132,252,.6); }
   .links a { display:inline-block; background:linear-gradient(90deg,#0284c7,#7c3aed); color:#fff; padding:10px 18px; border-radius:99px; margin:6px 10px 6px 0; box-shadow:0 4px 15px rgba(124,58,237,.35); }
   .links a:hover { transform:translateY(-3px); color:#fff; }
-</style>
+  @keyframes pulseGlow { 0%,100%{box-shadow:0 0 18px rgba(56,189,248,.6),0 0 36px rgba(168,85,247,.35)} 50%{box-shadow:0 0 28px rgba(56,189,248,.9),0 0 52px rgba(236,72,153,.55)} }
+  .hero { display:flex; align-items:center; gap:20px; flex-wrap:wrap; margin-bottom:12px; }
+  .avatar { width:96px; height:96px; border-radius:50%; object-fit:cover; border:3px solid #38bdf8; animation:pulseGlow 3.5s ease-in-out infinite, slideUp .6s ease both; }
+  </style>
 </head>
 <body>
-  <h1>Krishna Gupta <span>(@GAMERDEVILZS)</span></h1>
-  <p class="subtitle">Final-Year BCA Student at Invertis University • Python, AI/ML & Full-Stack Developer • CRC Student Coordinator • NVIDIA 6G Developer</p>
-
-  <p>
+    <div class="hero">
+    <img class="avatar" src="https://githubusercontent.com" alt="Krishna Gupta (@GAMERDEVILZS)" />
+    <div>
+      <h1 style="margin:0 0 4px 0">Krishna Gupta <span>(@GAMERDEVILZS)</span></h1>
+      <p class="subtitle" style="margin:0">Final-Year BCA Student at Invertis University • Python, AI/ML & Full-Stack Developer • CRC Student Coordinator • NVIDIA 6G Developer</p>
+    </div>
+    </div>
+  <p
     Hi! I’m <strong>Krishna Gupta</strong> (also known online as <strong>@GAMERDEVILZS</strong> and <strong>@the1_only</strong>), a final-year Bachelor of Computer Applications (BCA) student at <strong>Invertis University</strong>, Bareilly. I enjoy building practical tech solutions—ranging from computer vision models and PC-based personal AI assistants to full-stack web applications—while sharing learning roadmaps and projects in public.
   </p>
 
