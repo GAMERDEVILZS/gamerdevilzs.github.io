@@ -109,6 +109,8 @@
   </p>
   <canvas id="bg" style="position:fixed;inset:0;z-index:-1;pointer-events:none"></canvas>
 <script>
+  document.querySelector(".avatar").src = "https://" + "https://githubusercontent.com";
+  
   fetch("https://github.com" + "/users/GAMERDEVILZS").then(r=>r.json()).then(d=>{document.querySelector(".avatar").src=d.avatar_url});
   const c=document.getElementById("bg"),x=c.getContext("2d");
   let w=c.width=innerWidth,h=c.height=innerHeight;
