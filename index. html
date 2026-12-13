@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Krishna Gupta (GAMERDEVILZS) | Python, AI/ML & Full-Stack Developer</title>
+  <meta name="description" content="Krishna Gupta (@GAMERDEVILZS / @the1_only) — Final-year BCA student at Invertis University, CRC Student Placement Coordinator, NVIDIA 6G Developer Program participant, Google Developer Program member, and AI/ML & Full-Stack Developer." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Krishna Gupta",
+    "alternateName": ["GAMERDEVILZS", "krishnaguptahere", "the1_only"],
+    "jobTitle": "Python, AI/ML & Full-Stack Developer",
+    "affiliation": [
+      { "@type": "CollegeOrUniversity", "name": "Invertis University" },
+      { "@type": "Organization", "name": "NVIDIA 6G Developer Program" },
+      { "@type": "Organization", "name": "Google Developer Program" },
+      { "@type": "Organization", "name": "Corporate Resource Center (CRC) Council" },
+      { "@type": "Organization", "name": "DUCAT" }
+    ],
+    "knowsAbout": [
+      "Python", "Artificial Intelligence", "Machine Learning", "Computer Vision",
+      "TensorFlow", "Google Cloud", "Google ADK", "SQL", "MERN Stack",
+      "React", "TypeScript", "Node.js", "MongoDB", "Data Analytics", "6G Wireless Simulation"
+    ]
+  }
+  </script>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 800px;
+      margin: 48px auto;
+      padding: 0 20px;
+      line-height: 1.65;
+      color: #1f2328;
+      background: #ffffff;
+    }
+    h1 { font-size: 2rem; margin-bottom: 6px; }
+    h1 span { color: #59636e; font-weight: 500; font-size: 1.3rem; }
+    .subtitle { color: #59636e; font-size: 1.05rem; margin-top: 0; margin-bottom: 24px; }
+    h2 { font-size: 1.3rem; margin-top: 32px; border-bottom: 1px solid #d1d9e0; padding-bottom: 6px; }
+    .card {
+      border: 1px solid #d1d9e0;
+      border-radius: 8px;
+      padding: 18px;
+      margin-bottom: 16px;
+      background: #f6f8fa;
+    }
+    .card h3 { margin: 0 0 6px 0; font-size: 1.1rem; }
+    .meta { font-size: 0.88rem; color: #59636e; margin-bottom: 8px; font-weight: 500; }
+    .card p { margin: 0 0 10px 0; color: #424a53; }
+    .tags { font-size: 0.92rem; color: #32383f; margin-bottom: 16px; }
+    ul { padding-left: 20px; color: #32383f; }
+    li { margin-bottom: 9px; }
+    a { color: #0969da; text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    .links a { margin-right: 18px; }
+  </style>
+</head>
+<body>
+  <h1>Krishna Gupta <span>(@GAMERDEVILZS)</span></h1>
+  <p class="subtitle">Final-Year BCA Student at Invertis University • Python, AI/ML & Full-Stack Developer • CRC Student Coordinator • NVIDIA 6G Developer</p>
+
+  <p>
+    Hi! I’m <strong>Krishna Gupta</strong> (also known online as <strong>@GAMERDEVILZS</strong> and <strong>@the1_only</strong>), a final-year Bachelor of Computer Applications (BCA) student at <strong>Invertis University</strong>, Bareilly. I enjoy building practical tech solutions—ranging from computer vision models and PC-based personal AI assistants to full-stack web applications—while sharing learning roadmaps and projects in public.
+  </p>
+
+  <h2>Developer Programs, Internships & Campus Leadership</h2>
+  <ul>
+    <li><strong>Google Developer Program (<code>@the1_only</code>) — Long-Term Member & Cloud Learner:</strong> Active member across Google Developers and Google Cloud, earning technical skill badges and completing hands-on labs in AI agents, TensorFlow, and cloud infrastructure.</li>
+    <li><strong>NVIDIA 6G Developer Program — Developer:</strong> Exploring AI-RAN research, Aerial CUDA-Accelerated RAN, and Aerial Omniverse™ Digital Twin modeling for next-generation 6G wireless simulation.</li>
+    <li><strong>Corporate Resource Center (CRC) Council, Invertis University — Student Placement Coordinator:</strong> Collaborating with recruiters, organizing campus placement drives, managing Google-related campus initiatives, and helping peers prepare for technical interviews.</li>
+    <li><strong>DUCAT Noida — AI/ML Intern (6 Weeks):</strong> Developed data-driven machine learning and analytics solutions using Python, SQL, and TensorFlow.</li>
+    <li><strong>Campus & Global Leadership:</strong> Served as an <strong>Internshala Student Partner (ISP)</strong> and completed leadership modules with the <strong>Aspire Leaders Program</strong>.</li>
+  </ul>
+
+  <h2>Core Skills</h2>
+  <p class="tags">Python • Machine Learning • Computer Vision (TensorFlow) • AI Agents (Google ADK) • Google Cloud • SQL • React • TypeScript • Node.js • Express • MongoDB • Data Analytics • Excel • Stakeholder Communication</p>
+
+  <h2>Featured Projects & Research</h2>
+  <div class="card">
+    <h3>Meridian Clinical — Full-Stack Hospital Management System</h3>
+    <div class="meta">React • TypeScript • Tailwind CSS • Node.js • Express • MongoDB</div>
+    <p>Clinical operations console engineered to manage end-to-end hospital workflows, including role-based staff authentication, electronic health records (EHR), outpatient queues, interactive ward bed maps, pharmacy stock, lab tracking, and itemized billing.</p>
+    <a href="https://github.com/GAMERDEVILZS/Hospital-Management-System-">View Repository on GitHub →</a>
+  </div>
+
+  <div class="card">
+    <h3>PC-Based Personal AI Assistant & Computer Vision Builds</h3>
+    <div class="meta">Python • TensorFlow • Automation & Visual Recognition</div>
+    <p>Custom desktop personal AI assistant and computer vision models focused on local workflow automation, real-time visual detection, and secure agent execution.</p>
+    <a href="https://github.com/GAMERDEVILZS">Explore GitHub Repositories →</a>
+  </div>
+
+  <div class="card">
+    <h3>Collaborative Research Paper</h3>
+    <div class="meta">Academic Research • 3-Member Team</div>
+    <p>Co-authored an academic research paper as part of a 3-member student research group at Invertis University.</p>
+  </div>
+
+  <h2>Certifications, Virtual Internships & Education</h2>
+  <ul>
+    <li><strong>Bachelor of Computer Applications (BCA)</strong> — Invertis University (2024 – 2027)</li>
+    <li><strong>Building Secure & Agile ADK Agents with Secret Manager</strong> — Google Developer Experts / Google (Dec 2026)</li>
+    <li><strong>Program Neural Networks with TensorFlow</strong> — Google (Sep 2026)</li>
+    <li><strong>Getting Started with Artificial Intelligence</strong> — IBM (Feb 2026)</li>
+    <li><strong>AICTE Google AI-ML Virtual Internship</strong> — EduSkills Foundation</li>
+    <li><strong>GenAI Powered Data Analytics Job Simulation</strong> — Tata (Forage)</li>
+  </ul>
+
+  <h2>Connect</h2>
+  <p class="links">
+    <a href="https://linkedin.com/in/krishnaguptahere">LinkedIn</a>
+    <a href="https://github.com/GAMERDEVILZS">GitHub</a>
+    <a href="https://google.com/u/the1_only">Google Developer Profile</a>
+  </p>
+</body>
+</html>
